@@ -52,26 +52,11 @@ Project utama saya adalah [web](https://github.com/RoySubagya/web) — Ry.Univer
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## GitHub Analytics
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-<img src="https://github-readme-stats.vercel.app/api?username=RoySubagya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9" alt="GitHub Stats"/>
-
-</td>
-<td valign="top" width="50%">
-
-<img src="https://streak-stats.demolab.com?user=RoySubagya&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak"/>
-
-</td>
-</tr>
-</table>
+## Kalender Commit
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/ffffff/RoySubagya" alt="Contribution Calendar"/>
+<img src="assets/calendar.svg" alt="Kalender commit RoySubagya" width="100%"/>
 
 </div>
 
